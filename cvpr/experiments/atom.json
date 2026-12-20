@@ -1,0 +1,13 @@
+{
+  "11": 1777,
+  "23": 1780,
+  "37": 1779,
+  "avg": 1781,
+  "random": 1352.0,
+  "all+short": 1952,
+  "coverage": 1788,
+  "hits_by_source": {
+    "Geometry3k": 394,
+    "GeoQA": 1387
+  }
+}

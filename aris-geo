@@ -1,0 +1,13 @@
+#!/bin/bash
+set -eo pipefail
+base="$(dirname "$(readlink -f "$0")")"
+if [[ $# -gt 0 && -f "$1" ]]; then arg="$(realpath "$1")"; shift;set -- "$arg" "$@";fi
+args=()
+while (( $# )); do
+    if [[ "$1" == "--image" && -f "${2:-}" ]];then args+=("$1" "$(realpath "$2")"); shift 2;else args+=("$1");shift;fi
+done
+cd "$base"
+source env.sh
+unset OPENAI_API_KEY CODEX_API_KEY ANTHROPIC_API_KEY
+export CUDA_VISIBLE_DEVICES="${CUDA_VISIBLE_DEVICES:-0}"
+exec python src/agent.py "${args[@]}"

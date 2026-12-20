@@ -1,0 +1,15 @@
+{
+ "canonical": {
+  "switches": 0,
+  "identical_inputs": 2410,
+  "correct": 1742
+ },
+ "features1": {
+  "switches": 645,
+  "correct": 1466
+ },
+ "basic": {
+  "switches": 58,
+  "correct": 1776
+ }
+}

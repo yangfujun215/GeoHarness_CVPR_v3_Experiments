@@ -1,0 +1,74 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "goal": "MNP",
+  "history": [
+    {
+      "tools": [],
+      "status": "exhausted",
+      "rows": 6
+    },
+    {
+      "tools": [
+        "angle"
+      ],
+      "status": "answer",
+      "rows": 7
+    }
+  ],
+  "residual": "MNP",
+  "scores": {
+    "circle": -9.971275329589844,
+    "triangle": 2.0818240642547607,
+    "angle": 11.037156105041504,
+    "transfer": 5.8362274169921875
+  },
+  "status": "conditional_algebra_witness",
+  "canonical": "MNP",
+  "answer": "130",
+  "trace": [
+    {
+      "index": 4,
+      "rule": "wedge_chain",
+      "eq": "-LNM-LNP+MNP=0",
+      "multiplier": "1"
+    },
+    {
+      "index": 2,
+      "rule": "triangle",
+      "eq": "LMN+LNM+MLN-180=0",
+      "multiplier": "1"
+    },
+    {
+      "index": -1,
+      "rule": "given",
+      "eq": "MLN-NLP=0",
+      "multiplier": "-1"
+    },
+    {
+      "index": -2,
+      "rule": "given",
+      "eq": "NLP-25=0",
+      "multiplier": "-2"
+    },
+    {
+      "index": 0,
+      "rule": "right",
+      "eq": "LMN-90=0",
+      "multiplier": "-1"
+    },
+    {
+      "index": 3,
+      "rule": "triangle",
+      "eq": "LNP+LPN+NLP-180=0",
+      "multiplier": "1"
+    },
+    {
+      "index": 1,
+      "rule": "right",
+      "eq": "LPN-90=0",
+      "multiplier": "-1"
+    }
+  ],
+  "explanation": "将以下等式分别乘括号中的系数后相加。（1）-LNM-LNP+MNP=0，（1）LMN+LNM+MLN-180=0，（-1）MLN-NLP=0，（-2）NLP-25=0，（-1）LMN-90=0，（1）LNP+LPN+NLP-180=0，（-1）LPN-90=0。其余变量抵消，得到 ∠MNP = 130°。",
+  "model_comment_unverified": "利用三角形内角和定理、直角定义及已知等式，通过加减消元法推导角度关系。"
+}

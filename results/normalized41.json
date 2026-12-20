@@ -1,0 +1,83 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "goal": "MNP",
+  "history": [
+    {
+      "tools": [],
+      "status": "exhausted",
+      "rows": 6
+    },
+    {
+      "tools": [
+        "triangle"
+      ],
+      "status": "exhausted",
+      "rows": 6
+    },
+    {
+      "tools": [
+        "circle",
+        "triangle",
+        "angle",
+        "transfer"
+      ],
+      "status": "answer",
+      "rows": 7
+    }
+  ],
+  "selector": "canonical",
+  "residual": "MNP",
+  "scores": {
+    "circle": -9.642422676086426,
+    "triangle": 5.653631687164307,
+    "angle": 5.182760238647461,
+    "transfer": 4.105675220489502
+  },
+  "status": "conditional_algebra_witness",
+  "canonical": "MNP",
+  "answer": "130",
+  "trace": [
+    {
+      "index": 4,
+      "rule": "wedge_chain",
+      "eq": "-LNM-LNP+MNP=0",
+      "multiplier": "1"
+    },
+    {
+      "index": 2,
+      "rule": "triangle",
+      "eq": "LMN+LNM+MLN-180=0",
+      "multiplier": "1"
+    },
+    {
+      "index": -1,
+      "rule": "given",
+      "eq": "MLN-NLP=0",
+      "multiplier": "-1"
+    },
+    {
+      "index": -2,
+      "rule": "given",
+      "eq": "NLP-25=0",
+      "multiplier": "-2"
+    },
+    {
+      "index": 0,
+      "rule": "right",
+      "eq": "LMN-90=0",
+      "multiplier": "-1"
+    },
+    {
+      "index": 3,
+      "rule": "triangle",
+      "eq": "LNP+LPN+NLP-180=0",
+      "multiplier": "1"
+    },
+    {
+      "index": 1,
+      "rule": "right",
+      "eq": "LPN-90=0",
+      "multiplier": "-1"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"id": 3125, "group": "27e12f1fb706c785", "split": "test", "source": "GeoQA", "C": ["Shape(AO,OP,PA)", "Shape(PO,OB)", "Shape(CO,OA)", "Shape(BO,OC)", "Shape(OC,CD)", "Collinear(AOB)", "Collinear(POC)"], "T": ["Equal(LengthOfLine(AO),LengthOfLine(PO))", "Equal(MeasureOfAngle(OCD),50)", "ParallelBetweenLine(AB,CD)"], "I": [], "q": "PAO"}

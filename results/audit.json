@@ -1,0 +1,227 @@
+{
+ "n_train": 179,
+ "groups": [
+  591,
+  2403
+ ],
+ "ci": {
+  "canonical vs features1": [
+   -1.162,
+   -1.996,
+   -0.332
+  ],
+  "canonical vs basic": [
+   -1.701,
+   -2.614,
+   -0.829
+  ],
+  "canon_adaptive+long vs adaptive+long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "features1+direct vs base+direct": [
+   13.444,
+   12.189,
+   14.83
+  ],
+  "features1+long vs base+long": [
+   9.212,
+   8.108,
+   10.386
+  ],
+  "features1 vs base": [
+   25.768,
+   24.026,
+   27.545
+  ],
+  "features1 vs heuristic": [
+   1.12,
+   0.042,
+   2.238
+  ],
+  "features1 vs basic": [
+   -0.539,
+   -1.409,
+   0.333
+  ],
+  "features1 vs zero1": [
+   23.527,
+   21.793,
+   25.342
+  ],
+  "features1 vs features0": [
+   0.083,
+   -0.664,
+   0.831
+  ],
+  "features1+direct vs basic+direct": [
+   -0.041,
+   -0.789,
+   0.746
+  ],
+  "adaptive vs union": [
+   0.083,
+   0.0,
+   0.208
+  ],
+  "adaptive+long vs long": [
+   32.988,
+   31.13,
+   34.842
+  ],
+  "adaptive+long vs counts_adaptive+long": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "adaptive+long vs union+long": [
+   0.083,
+   0.0,
+   0.208
+  ],
+  "adaptive+long vs features1+long": [
+   3.527,
+   2.814,
+   4.277
+  ]
+ },
+ "source": {
+  "Geometry3k": 516,
+  "GeoQA": 1894
+ },
+ "rotations": [
+  {
+   "chosen": {
+    "3": 1256
+   },
+   "correct": 1203
+  },
+  {
+   "chosen": {
+    "3": 1255,
+    "2": 1
+   },
+   "correct": 1204
+  },
+  {
+   "chosen": {
+    "3": 918,
+    "1": 338
+   },
+   "correct": 1235
+  },
+  {
+   "chosen": {
+    "1": 1256
+   },
+   "correct": 1307
+  }
+ ],
+ "tokens": {
+  "direct-*": 500205,
+  "number-*": 7614,
+  "extended-*": 557392
+ },
+ "invariant": 0,
+ "checked": 2729,
+ "reject_plus_one": 2729,
+ "wrong_adaptive": [
+  [
+   1049,
+   "122",
+   238.0
+  ],
+  [
+   3253,
+   "60",
+   15.0
+  ],
+  [
+   3348,
+   "130",
+   150.0
+  ],
+  [
+   3703,
+   "135",
+   23.0
+  ],
+  [
+   6714,
+   "40",
+   65.0
+  ],
+  [
+   6728,
+   "90",
+   50.0
+  ]
+ ],
+ "mean_calls_action_rows_elimination_us": {
+  "base": [
+   1.0,
+   12.73,
+   1236.86
+  ],
+  "features1": [
+   1.52,
+   20.36,
+   2023.13
+  ],
+  "adaptive": [
+   1.78,
+   25.16,
+   2581.36
+  ],
+  "union": [
+   1.52,
+   21.76,
+   2280.74
+  ]
+ },
+ "vision": {
+  "parse": {
+   "formal": [
+    99,
+    100
+   ],
+   "direct": [
+    64,
+    106
+   ],
+   "parsed": [
+    12,
+    27
+   ],
+   "cascade": [
+    61,
+    109
+   ],
+   "match": 127,
+   "copied": 30,
+   "errors": 2
+  },
+  "reparse": {
+   "formal": [
+    99,
+    100
+   ],
+   "direct": [
+    64,
+    106
+   ],
+   "parsed": [
+    9,
+    18
+   ],
+   "cascade": [
+    60,
+    108
+   ],
+   "match": 116,
+   "copied": 0,
+   "errors": 8
+  }
+ }
+}

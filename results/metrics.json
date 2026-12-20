@@ -1,0 +1,800 @@
+{
+ "test": 2410,
+ "cut": 1060,
+ "retested": 1060,
+ "modes": {
+  "base": [
+   1149,
+   1154
+  ],
+  "heuristic": [
+   1743,
+   1748
+  ],
+  "union": [
+   1907,
+   1913
+  ],
+  "circle": [
+   1634,
+   1639
+  ],
+  "triangle": [
+   1307,
+   1314
+  ],
+  "angle": [
+   1264,
+   1271
+  ],
+  "transfer": [
+   1203,
+   1208
+  ],
+  "zero1": [
+   1203,
+   1208
+  ],
+  "features111": [
+   1762,
+   1768
+  ],
+  "features123": [
+   1768,
+   1774
+  ],
+  "features137": [
+   1761,
+   1768
+  ],
+  "features1": [
+   1770,
+   1776
+  ],
+  "zero0": [
+   1203,
+   1208
+  ],
+  "features011": [
+   1765,
+   1771
+  ],
+  "features023": [
+   1766,
+   1772
+  ],
+  "features037": [
+   1771,
+   1777
+  ],
+  "features0": [
+   1768,
+   1774
+  ],
+  "basic11": [
+   1784,
+   1790
+  ],
+  "basic23": [
+   1784,
+   1790
+  ],
+  "basic37": [
+   1785,
+   1791
+  ],
+  "basic": [
+   1783,
+   1789
+  ],
+  "canonical11": [
+   1747,
+   1753
+  ],
+  "canonical23": [
+   1741,
+   1746
+  ],
+  "canonical37": [
+   1747,
+   1753
+  ],
+  "canonical": [
+   1742,
+   1748
+  ],
+  "adaptive": [
+   1909,
+   1915
+  ],
+  "counts_adaptive": [
+   1910,
+   1916
+  ],
+  "canon_adaptive": [
+   1909,
+   1915
+  ],
+  "oracle": [
+   1882,
+   1887
+  ],
+  "direct": [
+   914,
+   1362
+  ],
+  "number": [
+   213,
+   2410
+  ],
+  "long": [
+   1332,
+   2239
+  ],
+  "base+direct": [
+   1630,
+   1872
+  ],
+  "base+number": [
+   1222,
+   2410
+  ],
+  "base+long": [
+   1820,
+   2305
+  ],
+  "heuristic+direct": [
+   1931,
+   2101
+  ],
+  "heuristic+number": [
+   1796,
+   2410
+  ],
+  "heuristic+long": [
+   2025,
+   2345
+  ],
+  "union+direct": [
+   2055,
+   2185
+  ],
+  "union+number": [
+   1952,
+   2410
+  ],
+  "union+long": [
+   2125,
+   2363
+  ],
+  "zero1+direct": [
+   1677,
+   1903
+  ],
+  "zero1+number": [
+   1272,
+   2410
+  ],
+  "zero1+long": [
+   1860,
+   2310
+  ],
+  "features1+direct": [
+   1954,
+   2115
+  ],
+  "features1+number": [
+   1824,
+   2410
+  ],
+  "features1+long": [
+   2042,
+   2347
+  ],
+  "features0+direct": [
+   1948,
+   2106
+  ],
+  "features0+number": [
+   1819,
+   2410
+  ],
+  "features0+long": [
+   2041,
+   2341
+  ],
+  "basic+direct": [
+   1955,
+   2116
+  ],
+  "basic+number": [
+   1834,
+   2410
+  ],
+  "basic+long": [
+   2045,
+   2346
+  ],
+  "canonical+direct": [
+   1926,
+   2092
+  ],
+  "canonical+number": [
+   1795,
+   2410
+  ],
+  "canonical+long": [
+   2024,
+   2338
+  ],
+  "adaptive+direct": [
+   2057,
+   2187
+  ],
+  "adaptive+number": [
+   1954,
+   2410
+  ],
+  "adaptive+long": [
+   2127,
+   2364
+  ],
+  "counts_adaptive+direct": [
+   2058,
+   2188
+  ],
+  "counts_adaptive+number": [
+   1955,
+   2410
+  ],
+  "counts_adaptive+long": [
+   2127,
+   2364
+  ],
+  "canon_adaptive+direct": [
+   2057,
+   2187
+  ],
+  "canon_adaptive+number": [
+   1954,
+   2410
+  ],
+  "canon_adaptive+long": [
+   2127,
+   2364
+  ]
+ },
+ "chosen": {
+  "angle": 269,
+  "triangle": 333,
+  "circle": 554,
+  "transfer": 100
+ },
+ "source": {
+  "GeoQA": {
+   "base": [
+    830,
+    834
+   ],
+   "heuristic": [
+    1348,
+    1352
+   ],
+   "union": [
+    1498,
+    1503
+   ],
+   "circle": [
+    1283,
+    1287
+   ],
+   "triangle": [
+    977,
+    982
+   ],
+   "angle": [
+    892,
+    898
+   ],
+   "transfer": [
+    883,
+    887
+   ],
+   "zero1": [
+    883,
+    887
+   ],
+   "features111": [
+    1384,
+    1389
+   ],
+   "features123": [
+    1385,
+    1390
+   ],
+   "features137": [
+    1379,
+    1384
+   ],
+   "features1": [
+    1387,
+    1392
+   ],
+   "zero0": [
+    883,
+    887
+   ],
+   "features011": [
+    1380,
+    1385
+   ],
+   "features023": [
+    1382,
+    1387
+   ],
+   "features037": [
+    1385,
+    1390
+   ],
+   "features0": [
+    1384,
+    1389
+   ],
+   "basic11": [
+    1385,
+    1390
+   ],
+   "basic23": [
+    1385,
+    1390
+   ],
+   "basic37": [
+    1386,
+    1391
+   ],
+   "basic": [
+    1384,
+    1389
+   ],
+   "canonical11": [
+    1364,
+    1369
+   ],
+   "canonical23": [
+    1361,
+    1365
+   ],
+   "canonical37": [
+    1366,
+    1371
+   ],
+   "canonical": [
+    1361,
+    1366
+   ],
+   "adaptive": [
+    1499,
+    1504
+   ],
+   "counts_adaptive": [
+    1500,
+    1505
+   ],
+   "canon_adaptive": [
+    1499,
+    1504
+   ],
+   "oracle": [
+    1473,
+    1477
+   ],
+   "direct": [
+    741,
+    1083
+   ],
+   "number": [
+    141,
+    1894
+   ],
+   "long": [
+    1055,
+    1770
+   ],
+   "base+direct": [
+    1251,
+    1448
+   ],
+   "base+number": [
+    891,
+    1894
+   ],
+   "base+long": [
+    1411,
+    1813
+   ],
+   "heuristic+direct": [
+    1510,
+    1644
+   ],
+   "heuristic+number": [
+    1390,
+    1894
+   ],
+   "heuristic+long": [
+    1586,
+    1844
+   ],
+   "union+direct": [
+    1623,
+    1722
+   ],
+   "union+number": [
+    1532,
+    1894
+   ],
+   "union+long": [
+    1677,
+    1860
+   ],
+   "zero1+direct": [
+    1297,
+    1478
+   ],
+   "zero1+number": [
+    940,
+    1894
+   ],
+   "zero1+long": [
+    1451,
+    1818
+   ],
+   "features1+direct": [
+    1543,
+    1668
+   ],
+   "features1+number": [
+    1429,
+    1894
+   ],
+   "features1+long": [
+    1610,
+    1851
+   ],
+   "features0+direct": [
+    1535,
+    1659
+   ],
+   "features0+number": [
+    1424,
+    1894
+   ],
+   "features0+long": [
+    1606,
+    1845
+   ],
+   "basic+direct": [
+    1531,
+    1660
+   ],
+   "basic+number": [
+    1424,
+    1894
+   ],
+   "basic+long": [
+    1603,
+    1847
+   ],
+   "canonical+direct": [
+    1516,
+    1646
+   ],
+   "canonical+number": [
+    1402,
+    1894
+   ],
+   "canonical+long": [
+    1593,
+    1843
+   ],
+   "adaptive+direct": [
+    1624,
+    1723
+   ],
+   "adaptive+number": [
+    1533,
+    1894
+   ],
+   "adaptive+long": [
+    1678,
+    1861
+   ],
+   "counts_adaptive+direct": [
+    1625,
+    1724
+   ],
+   "counts_adaptive+number": [
+    1534,
+    1894
+   ],
+   "counts_adaptive+long": [
+    1678,
+    1861
+   ],
+   "canon_adaptive+direct": [
+    1624,
+    1723
+   ],
+   "canon_adaptive+number": [
+    1533,
+    1894
+   ],
+   "canon_adaptive+long": [
+    1678,
+    1861
+   ]
+  },
+  "Geometry3k": {
+   "base": [
+    319,
+    320
+   ],
+   "heuristic": [
+    395,
+    396
+   ],
+   "union": [
+    409,
+    410
+   ],
+   "circle": [
+    351,
+    352
+   ],
+   "triangle": [
+    330,
+    332
+   ],
+   "angle": [
+    372,
+    373
+   ],
+   "transfer": [
+    320,
+    321
+   ],
+   "zero1": [
+    320,
+    321
+   ],
+   "features111": [
+    378,
+    379
+   ],
+   "features123": [
+    383,
+    384
+   ],
+   "features137": [
+    382,
+    384
+   ],
+   "features1": [
+    383,
+    384
+   ],
+   "zero0": [
+    320,
+    321
+   ],
+   "features011": [
+    385,
+    386
+   ],
+   "features023": [
+    384,
+    385
+   ],
+   "features037": [
+    386,
+    387
+   ],
+   "features0": [
+    384,
+    385
+   ],
+   "basic11": [
+    399,
+    400
+   ],
+   "basic23": [
+    399,
+    400
+   ],
+   "basic37": [
+    399,
+    400
+   ],
+   "basic": [
+    399,
+    400
+   ],
+   "canonical11": [
+    383,
+    384
+   ],
+   "canonical23": [
+    380,
+    381
+   ],
+   "canonical37": [
+    381,
+    382
+   ],
+   "canonical": [
+    381,
+    382
+   ],
+   "adaptive": [
+    410,
+    411
+   ],
+   "counts_adaptive": [
+    410,
+    411
+   ],
+   "canon_adaptive": [
+    410,
+    411
+   ],
+   "oracle": [
+    409,
+    410
+   ],
+   "direct": [
+    173,
+    279
+   ],
+   "number": [
+    72,
+    516
+   ],
+   "long": [
+    277,
+    469
+   ],
+   "base+direct": [
+    379,
+    424
+   ],
+   "base+number": [
+    331,
+    516
+   ],
+   "base+long": [
+    409,
+    492
+   ],
+   "heuristic+direct": [
+    421,
+    457
+   ],
+   "heuristic+number": [
+    406,
+    516
+   ],
+   "heuristic+long": [
+    439,
+    501
+   ],
+   "union+direct": [
+    432,
+    463
+   ],
+   "union+number": [
+    420,
+    516
+   ],
+   "union+long": [
+    448,
+    503
+   ],
+   "zero1+direct": [
+    380,
+    425
+   ],
+   "zero1+number": [
+    332,
+    516
+   ],
+   "zero1+long": [
+    409,
+    492
+   ],
+   "features1+direct": [
+    411,
+    447
+   ],
+   "features1+number": [
+    395,
+    516
+   ],
+   "features1+long": [
+    432,
+    496
+   ],
+   "features0+direct": [
+    413,
+    447
+   ],
+   "features0+number": [
+    395,
+    516
+   ],
+   "features0+long": [
+    435,
+    496
+   ],
+   "basic+direct": [
+    424,
+    456
+   ],
+   "basic+number": [
+    410,
+    516
+   ],
+   "basic+long": [
+    442,
+    499
+   ],
+   "canonical+direct": [
+    410,
+    446
+   ],
+   "canonical+number": [
+    393,
+    516
+   ],
+   "canonical+long": [
+    431,
+    495
+   ],
+   "adaptive+direct": [
+    433,
+    464
+   ],
+   "adaptive+number": [
+    421,
+    516
+   ],
+   "adaptive+long": [
+    449,
+    503
+   ],
+   "counts_adaptive+direct": [
+    433,
+    464
+   ],
+   "counts_adaptive+number": [
+    421,
+    516
+   ],
+   "counts_adaptive+long": [
+    449,
+    503
+   ],
+   "canon_adaptive+direct": [
+    433,
+    464
+   ],
+   "canon_adaptive+number": [
+    421,
+    516
+   ],
+   "canon_adaptive+long": [
+    449,
+    503
+   ]
+  }
+ },
+ "cut_long": 171
+}

@@ -1,0 +1,4 @@
+# Python 3.10, CPU reproduction of saved outputs and figures
+numpy==2.2.6
+matplotlib==3.10.9
+Pillow==12.3.0
